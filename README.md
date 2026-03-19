@@ -1,3 +1,3 @@
 # Ip-tracker 
 
-A simple python IP-location grabber for Educational Purposes using ipapi's API.
+A simple python IP-location query using ipapi's API.
